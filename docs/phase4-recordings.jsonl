@@ -1,0 +1,9 @@
+{"id":"esports","moves":"1. e4 Nf6 2. e5 d5 3. exd6 Nc6 4. dxc7 Bf5 5. cxd8=Q+ Rxd8 6. Bb5 e6 7. Bxc6+ bxc6","secs":29.5,"avgFps":60,"minFps":30,"ep":true,"promo":true,"captures":6,"bytes":20797465,"errors":[]}
+{"id":"traditional","moves":"1. e4 Nf6 2. e5 d5 3. exd6 Nc6 4. dxc7 Bf5 5. cxd8=Q+ Rxd8 6. Bb5 e6 7. Bxc6+ bxc6","secs":29.5,"avgFps":60,"minFps":30,"ep":true,"promo":true,"captures":6,"bytes":20723248,"errors":[]}
+{"id":"japan","moves":"1. e4 Nf6 2. e5 d5 3. exd6 Nc6 4. dxc7 Bf5 5. cxd8=Q+ Rxd8 6. Bb5 e6 7. Bxc6+ bxc6","secs":29.6,"avgFps":60,"minFps":60,"ep":true,"promo":true,"captures":6,"bytes":21668468,"errors":[]}
+{"id":"india","moves":"1. e4 Nf6 2. e5 d5 3. exd6 Nc6 4. dxc7 Bf5 5. cxd8=Q+ Rxd8 6. Bb5 e6 7. Bxc6+ bxc6","secs":29.6,"avgFps":60,"minFps":20,"ep":true,"promo":true,"captures":6,"bytes":23613221,"errors":[]}
+{"id":"usa","moves":"1. e4 Nf6 2. e5 d5 3. exd6 Nc6 4. dxc7 Bf5 5. cxd8=Q+ Rxd8 6. Bb5 e6 7. Bxc6+ bxc6","secs":29.6,"avgFps":60,"minFps":30,"ep":true,"promo":true,"captures":6,"bytes":21181999,"errors":[]}
+{"id":"egypt","moves":"1. e4 Nf6 2. e5 d5 3. exd6 Nc6 4. dxc7 Bf5 5. cxd8=Q+ Rxd8 6. Bb5 e6 7. Bxc6+ bxc6","secs":29.5,"avgFps":60,"minFps":60,"ep":true,"promo":true,"captures":6,"bytes":20162968,"errors":[]}
+{"id":"royal","moves":"1. e4 Nf6 2. e5 d5 3. exd6 Nc6 4. dxc7 Bf5 5. cxd8=Q+ Rxd8 6. Bb5 e6 7. Bxc6+ bxc6","secs":29.5,"avgFps":60,"minFps":60,"ep":true,"promo":true,"captures":6,"bytes":21115376,"errors":[]}
+{"id":"shadow","moves":"1. e4 Nf6 2. e5 d5 3. exd6 Nc6 4. dxc7 Bf5 5. cxd8=Q+ Rxd8 6. Bb5 e6 7. Bxc6+ bxc6","secs":29.5,"avgFps":60,"minFps":60,"ep":true,"promo":true,"captures":6,"bytes":21139439,"errors":[]}
+

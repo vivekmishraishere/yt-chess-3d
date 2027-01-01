@@ -1,0 +1,63 @@
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - import "./tools/qaSavePlugin" without a file extension (vite.config.ts:3:30). Add the file extension
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+ RUN  v5.0.4 chess-realms
+ ✓ tests/qa-lines.test.ts > QA scripted lines > test line has en passant, captures and capture-promotion 5ms
+ ✓ tests/qa-lines.test.ts > QA scripted lines > long game ends by threefold repetition exactly on the last move 4ms
+ ✓ tests/rules.test.ts > FEN > round-trips 2ms
+ ✓ tests/rules.test.ts > FEN > rejects invalid FEN 0ms
+ ✓ tests/rules.test.ts > SAN > generates castling, captures, promotion, check and mate 5ms
+ ✓ tests/rules.test.ts > SAN > disambiguates by file, rank and square 2ms
+ ✓ tests/rules.test.ts > SAN > parses SAN and UCI 1ms
+ ✓ tests/rules.test.ts > Special moves > en passant only immediately after the double push 3ms
+ ✓ tests/rules.test.ts > Special moves > en passant illegal when it exposes the king on the rank 0ms
+ ✓ tests/rules.test.ts > Special moves > castling is blocked through check, out of check, and after rights are lost 1ms
+ ✓ tests/rules.test.ts > Special moves > promotion offers all four pieces and places the chosen one 0ms
+ ✓ tests/rules.test.ts > Game end rules > scholar's mate is checkmate 1ms
+ ✓ tests/rules.test.ts > Game end rules > stalemate 0ms
+ ✓ tests/rules.test.ts > Game end rules > threefold repetition (automatic) 1ms
+ ✓ tests/rules.test.ts > Game end rules > positions differing only by castling rights are not repetitions 1ms
+ ✓ tests/rules.test.ts > Game end rules > 50-move rule 0ms
+ ✓ tests/rules.test.ts > Game end rules > checkmate on the 100th half-move beats the 50-move rule 0ms
+ ✓ tests/rules.test.ts > Game end rules > insufficient material 0ms
+ ✓ tests/rules.test.ts > Game end rules > timeout vs insufficient material is a draw 0ms
+ ✓ tests/rules.test.ts > Game end rules > resign and draw agreement; undo clears them 0ms
+ ✓ tests/rules.test.ts > Game end rules > undo restores the exact position 2ms
+ ✓ tests/rules.test.ts > Game end rules > move text 0ms
+ ✓ tests/rules.test.ts > Clock > counts down the active side and flags 0ms
+ ✓ tests/rules.test.ts > Clock > formats 0ms
+ ✓ tests/rules.test.ts > Best moments > captures the mate and writes captions 1ms
+ ✓ tests/perft.test.ts > perft: Start position > depth 1 = 20 1ms
+ ✓ tests/perft.test.ts > perft: Start position > depth 2 = 400 1ms
+ ✓ tests/perft.test.ts > perft: Start position > depth 3 = 8,902 7ms
+ ✓ tests/perft.test.ts > perft: Start position > depth 4 = 197,281 62ms
+ ✓ tests/perft.test.ts > perft: Start position > depth 5 = 4,865,609 1335ms
+ ✓ tests/perft.test.ts > perft: Kiwipete > depth 1 = 48 0ms
+ ✓ tests/perft.test.ts > perft: Kiwipete > depth 2 = 2,039 1ms
+ ✓ tests/perft.test.ts > perft: Kiwipete > depth 3 = 97,862 26ms
+ ✓ tests/perft.test.ts > perft: Kiwipete > depth 4 = 4,085,603 1110ms
+ ✓ tests/perft.test.ts > perft: Position 3 (en passant / pins) > depth 1 = 14 0ms
+ ✓ tests/perft.test.ts > perft: Position 3 (en passant / pins) > depth 2 = 191 0ms
+ ✓ tests/perft.test.ts > perft: Position 3 (en passant / pins) > depth 3 = 2,812 1ms
+ ✓ tests/perft.test.ts > perft: Position 3 (en passant / pins) > depth 4 = 43,238 14ms
+ ✓ tests/perft.test.ts > perft: Position 3 (en passant / pins) > depth 5 = 674,624 204ms
+ ✓ tests/perft.test.ts > perft: Position 4 (promotions / castling) > depth 1 = 6 0ms
+ ✓ tests/perft.test.ts > perft: Position 4 (promotions / castling) > depth 2 = 264 0ms
+ ✓ tests/perft.test.ts > perft: Position 4 (promotions / castling) > depth 3 = 9,467 2ms
+ ✓ tests/perft.test.ts > perft: Position 4 (promotions / castling) > depth 4 = 422,333 116ms
+ ✓ tests/perft.test.ts > perft: Position 4 mirrored > depth 1 = 6 0ms
+ ✓ tests/perft.test.ts > perft: Position 4 mirrored > depth 2 = 264 0ms
+ ✓ tests/perft.test.ts > perft: Position 4 mirrored > depth 3 = 9,467 3ms
+ ✓ tests/perft.test.ts > perft: Position 4 mirrored > depth 4 = 422,333 116ms
+ ✓ tests/perft.test.ts > perft: Position 5 > depth 1 = 44 0ms
+ ✓ tests/perft.test.ts > perft: Position 5 > depth 2 = 1,486 1ms
+ ✓ tests/perft.test.ts > perft: Position 5 > depth 3 = 62,379 21ms
+ ✓ tests/perft.test.ts > perft: Position 5 > depth 4 = 2,103,487 599ms
+ ✓ tests/perft.test.ts > perft: Position 6 > depth 1 = 46 0ms
+ ✓ tests/perft.test.ts > perft: Position 6 > depth 2 = 2,079 1ms
+ ✓ tests/perft.test.ts > perft: Position 6 > depth 3 = 89,890 22ms
+ ✓ tests/perft.test.ts > perft: Position 6 > depth 4 = 3,894,594 968ms
+ Test Files  3 passed (3)
+      Tests  55 passed (55)
+   Start at  11:17:50
+   Duration  4.79s (tests 95%, transform 3%, import 1%)

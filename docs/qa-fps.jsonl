@@ -1,0 +1,16 @@
+{"id":"esports","tier":"high","idle":{"fps":60,"p95ms":17.6,"worstMs":18.1},"cine":{"fps":60,"p95ms":17.7,"worstMs":22.3},"tris":130610,"calls":229}
+{"id":"traditional","tier":"high","idle":{"fps":59,"p95ms":19.2,"worstMs":36.3},"cine":{"fps":58,"p95ms":21,"worstMs":25},"tris":114994,"calls":213}
+{"id":"japan","tier":"high","idle":{"fps":55,"p95ms":21,"worstMs":22.1},"cine":{"fps":60,"p95ms":18,"worstMs":20.1},"tris":136413,"calls":230}
+{"id":"india","tier":"high","idle":{"fps":60,"p95ms":19.1,"worstMs":23.3},"cine":{"fps":54,"p95ms":17.5,"worstMs":255.6},"tris":140282,"calls":228}
+{"id":"usa","tier":"high","idle":{"fps":60,"p95ms":17.5,"worstMs":17.8},"cine":{"fps":60,"p95ms":17.5,"worstMs":17.9},"tris":121368,"calls":230}
+{"id":"egypt","tier":"high","idle":{"fps":60,"p95ms":17.5,"worstMs":17.7},"cine":{"fps":60,"p95ms":17.6,"worstMs":18},"tris":131400,"calls":217}
+{"id":"royal","tier":"high","idle":{"fps":53,"p95ms":28.7,"worstMs":32},"cine":{"fps":60,"p95ms":17.3,"worstMs":18.6},"tris":127502,"calls":224}
+{"id":"shadow","tier":"high","idle":{"fps":52,"p95ms":21.7,"worstMs":24.4},"cine":{"fps":60,"p95ms":17.7,"worstMs":21},"tris":130562,"calls":223}
+{"id":"esports","tier":"low","idle":{"fps":60,"p95ms":17.2,"worstMs":18.8},"cine":{"fps":60,"p95ms":17,"worstMs":20.2},"tris":91302,"calls":229}
+{"id":"traditional","tier":"low","idle":{"fps":60,"p95ms":16.9,"worstMs":17.2},"cine":{"fps":60,"p95ms":16.9,"worstMs":18},"tris":81194,"calls":214}
+{"id":"japan","tier":"low","idle":{"fps":60,"p95ms":17,"worstMs":17.1},"cine":{"fps":60,"p95ms":16.9,"worstMs":17.9},"tris":96201,"calls":230}
+{"id":"india","tier":"low","idle":{"fps":60,"p95ms":17.4,"worstMs":17.8},"cine":{"fps":60,"p95ms":17.4,"worstMs":24.1},"tris":105022,"calls":228}
+{"id":"usa","tier":"low","idle":{"fps":60,"p95ms":17.6,"worstMs":18},"cine":{"fps":60,"p95ms":17.7,"worstMs":18.4},"tris":88780,"calls":227}
+{"id":"egypt","tier":"low","idle":{"fps":60,"p95ms":17.7,"worstMs":17.8},"cine":{"fps":60,"p95ms":17.6,"worstMs":18.1},"tris":90902,"calls":216}
+{"id":"royal","tier":"low","idle":{"fps":60,"p95ms":17.7,"worstMs":17.8},"cine":{"fps":60,"p95ms":17.7,"worstMs":18.4},"tris":96706,"calls":222}
+{"id":"shadow","tier":"low","idle":{"fps":60,"p95ms":17.4,"worstMs":17.7},"cine":{"fps":60,"p95ms":17.5,"worstMs":18.1},"tris":99204,"calls":225}

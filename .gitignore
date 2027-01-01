@@ -1,0 +1,7 @@
+node_modules
+dist
+.DS_Store
+
+# Large QA screenshots and recordings stay local (regenerate with tools/qa)
+docs/media/*
+!docs/media/overview-all-arenas.jpg
